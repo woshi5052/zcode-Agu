@@ -837,5 +837,85 @@
       "tp1": 5.18,
       "tp2": 5.37
     }
+  },
+  {
+    "id": "002050_2026-11-30",
+    "date": "2026-11-30",
+    "code": "002050",
+    "name": "三花智控",
+    "entry_price": 36.28,
+    "stop_loss": 35.55,
+    "stop_pct": 2.01,
+    "confidence": "MEDIUM",
+    "signals": [
+      "MACD金叉+RSI>50",
+      "🟢主力净流入3.49亿",
+      "观察参考:一手超10%仓位预算,模拟盘未跟踪"
+    ],
+    "status": "pending",
+    "pnl_pct": null,
+    "closed_date": null,
+    "trade_plan": {
+      "mode": "watch",
+      "shares": null,
+      "first_shares": null,
+      "add_shares": null,
+      "add_price": null,
+      "tp1": 39.18,
+      "tp2": 42.05
+    }
+  },
+  {
+    "id": "002179_2026-11-30",
+    "date": "2026-11-30",
+    "code": "002179",
+    "name": "中航光电",
+    "entry_price": 36.19,
+    "stop_loss": 35.47,
+    "stop_pct": 1.99,
+    "confidence": "MEDIUM",
+    "signals": [
+      "MACD金叉+RSI>50",
+      "⚠️主力净流出0.05亿(评分已下调)",
+      "观察参考:一手超10%仓位预算,模拟盘未跟踪"
+    ],
+    "status": "pending",
+    "pnl_pct": null,
+    "closed_date": null,
+    "trade_plan": {
+      "mode": "watch",
+      "shares": null,
+      "first_shares": null,
+      "add_shares": null,
+      "add_price": null,
+      "tp1": 39.09,
+      "tp2": 39.52
+    }
+  },
+  {
+    "id": "000725_2026-11-30",
+    "date": "2026-11-30",
+    "code": "000725",
+    "name": "京东方A",
+    "entry_price": 4.76,
+    "stop_loss": 4.66,
+    "stop_pct": 2.1,
+    "confidence": "MEDIUM",
+    "signals": [
+      "MACD金叉+RSI>50",
+      "⚠️主力净流出3.55亿(评分已下调)"
+    ],
+    "status": "pending",
+    "pnl_pct": null,
+    "closed_date": null,
+    "trade_plan": {
+      "mode": "split",
+      "shares": 200,
+      "first_shares": 100,
+      "add_shares": 100,
+      "add_price": 4.46,
+      "tp1": 5.14,
+      "tp2": 5.33
+    }
   }
 ]
