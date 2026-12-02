@@ -825,9 +825,9 @@
       "MACD金叉+RSI>50",
       "🟢主力净流入4.18亿"
     ],
-    "status": "pending",
-    "pnl_pct": null,
-    "closed_date": null,
+    "status": "hit_stop",
+    "pnl_pct": -2.08,
+    "closed_date": "2026-12-02",
     "trade_plan": {
       "mode": "split",
       "shares": 200,
@@ -852,9 +852,9 @@
       "🟢主力净流入3.49亿",
       "观察参考:一手超10%仓位预算,模拟盘未跟踪"
     ],
-    "status": "pending",
-    "pnl_pct": null,
-    "closed_date": null,
+    "status": "hit_stop",
+    "pnl_pct": -2.01,
+    "closed_date": "2026-12-02",
     "trade_plan": {
       "mode": "watch",
       "shares": null,
@@ -905,9 +905,9 @@
       "MACD金叉+RSI>50",
       "⚠️主力净流出3.55亿(评分已下调)"
     ],
-    "status": "pending",
-    "pnl_pct": null,
-    "closed_date": null,
+    "status": "hit_stop",
+    "pnl_pct": -2.1,
+    "closed_date": "2026-12-02",
     "trade_plan": {
       "mode": "split",
       "shares": 200,

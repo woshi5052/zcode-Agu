@@ -1,28 +1,12 @@
 {
-  "time_bjt": "2026-12-01 04:32:01",
+  "time_bjt": "2026-12-02 08:44:05",
   "feishu_ok": true,
   "feishu_skipped": false,
-  "event": "schedule",
-  "final_count": 3,
+  "event": "workflow_dispatch",
+  "final_count": 0,
   "data_count": 49,
-  "regime": "bull",
+  "regime": "sideways",
   "watch_pick": null,
-  "ai_used": true,
-  "fund_flags": [
-    {
-      "code": "002050",
-      "fund_flag": "IN",
-      "flow_yi": 3.49
-    },
-    {
-      "code": "002179",
-      "fund_flag": "OUT",
-      "flow_yi": -0.05
-    },
-    {
-      "code": "000725",
-      "fund_flag": "OUT",
-      "flow_yi": -3.55
-    }
-  ]
+  "ai_used": false,
+  "fund_flags": []
 }
