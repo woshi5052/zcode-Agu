@@ -2,8 +2,10 @@ name: Daily A-Share Quant Update
 
 on:
   schedule:
-    # 交易日 15:30 北京时间 = 07:30 UTC (周一到周五)
-    - cron: '30 7 * * 1-5'
+    # [修复 2026-12-02] 07:30 UTC 是 Actions 最拥堵的整点半点档: 近三周实际触发
+    # 从 BJT 次日 01:17 一路拖到 04:26, 12-01 那次被 GitHub 直接丢弃(0 次运行)。
+    # 改到非整点: 交易日 16:13 北京时间 = 08:13 UTC (周一到周五)
+    - cron: '13 8 * * 1-5'
   workflow_dispatch:  # 手动触发
   push:
     branches: [master]
