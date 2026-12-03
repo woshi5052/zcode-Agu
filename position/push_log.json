@@ -1,8 +1,8 @@
 {
-  "time_bjt": "2026-12-02 08:44:05",
+  "time_bjt": "2026-12-03 18:15:01",
   "feishu_ok": true,
   "feishu_skipped": false,
-  "event": "workflow_dispatch",
+  "event": "schedule",
   "final_count": 0,
   "data_count": 49,
   "regime": "sideways",
