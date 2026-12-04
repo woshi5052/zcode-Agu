@@ -1,12 +1,12 @@
 {
-  "time_bjt": "2026-12-03 18:15:01",
+  "time_bjt": "2026-12-05 01:01:45",
   "feishu_ok": true,
   "feishu_skipped": false,
   "event": "schedule",
   "final_count": 0,
   "data_count": 49,
-  "regime": "sideways",
-  "watch_pick": null,
+  "regime": "bear",
+  "watch_pick": "002179",
   "ai_used": false,
   "fund_flags": []
 }

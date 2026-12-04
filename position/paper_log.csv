@@ -69,3 +69,4 @@
 2026-12-02 00:45:41|SNAPSHOT|cash=9036 pos=910 total=9946 pnl=-54 positions=1
 2026-12-03 10:16:14|SELL_FILL|000725 | fill_price=4.55 | signal_price=4.55 | slippage=-0.05% | fee=5.91 | PnL=-3.95%
 2026-12-03 10:16:15|SNAPSHOT|cash=9939 pos=0 total=9939 pnl=-61 positions=0
+2026-12-04 17:03:34|SNAPSHOT|cash=9939 pos=0 total=9939 pnl=-61 positions=0
