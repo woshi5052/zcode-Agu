@@ -932,9 +932,9 @@
       "🟢主力净流入0.23亿",
       "观察参考:一手超10%仓位预算,模拟盘未跟踪"
     ],
-    "status": "pending",
-    "pnl_pct": null,
-    "closed_date": null,
+    "status": "hit_stop",
+    "pnl_pct": -1.99,
+    "closed_date": "2026-12-16",
     "trade_plan": {
       "mode": "watch",
       "shares": null,
