@@ -1,9 +1,7 @@
 {
   "cash": 9899.949082750001,
   "positions": {},
-  "cooldown": {
-    "000002": "2026-12-21"
-  },
+  "cooldown": {},
   "pending_orders": [],
   "trades": [
     {
@@ -40,5 +38,5 @@
       "fee": 5.89
     }
   ],
-  "last_run": "2026-12-18"
+  "last_run": "2026-12-21"
 }
