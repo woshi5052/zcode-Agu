@@ -1,39 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:44:58.831005",
-  "count": 1,
-  "recommendations": [
-    {
-      "code": "002050",
-      "name": "三花智控",
-      "entry_price": 36.04,
-      "stop_loss": 35.32,
-      "stop_pct": 2.0,
-      "target_price": 41.24,
-      "target_pct": 14.43,
-      "holding_days": 20,
-      "score": 64.4,
-      "confidence": "MEDIUM",
-      "signals": [
-        "MACD金叉+RSI>50",
-        "🟢主力净流入3.99亿",
-        "观察参考:一手超10%仓位预算,模拟盘未跟踪"
-      ],
-      "current_price": 36.04,
-      "reason": "趋势确认",
-      "regime": "sideways",
-      "max_positions": 1,
-      "fund_flow_main_yi": 3.99,
-      "fund_flag": "IN",
-      "trade_plan": {
-        "mode": "watch",
-        "stop_loss": 35.32,
-        "tp1": 38.92,
-        "tp2": 41.24,
-        "note": "一手¥3604 > 预算¥1000, 仅观察不建仓"
-      },
-      "ai_source": "DeepSeek",
-      "ai_sentiment": "🔴 高位回调风险大"
-    }
-  ]
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:45:49.067239",
+  "count": 0,
+  "recommendations": []
 }
