@@ -1,44 +1,39 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:27:15.391101",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:43:23.717308",
   "count": 1,
   "recommendations": [
     {
-      "code": "000630",
-      "name": "铜陵有色",
-      "entry_price": 4.59,
-      "stop_loss": 4.5,
-      "stop_pct": 1.96,
-      "target_price": 5.01,
-      "target_pct": 9.15,
+      "code": "000063",
+      "name": "中兴通讯",
+      "entry_price": 28.19,
+      "stop_loss": 27.63,
+      "stop_pct": 1.99,
+      "target_price": 30.43,
+      "target_pct": 7.95,
       "holding_days": 20,
-      "score": 74.3,
-      "confidence": "HIGH",
+      "score": 57.3,
+      "confidence": "LOW",
       "signals": [
         "MACD金叉+RSI>50",
-        "资金面获取失败(不计分)"
+        "🟢主力净流入3.02亿",
+        "观察参考:一手超10%仓位预算,模拟盘未跟踪"
       ],
-      "current_price": 4.59,
+      "current_price": 28.19,
       "reason": "趋势确认",
       "regime": "sideways",
       "max_positions": 1,
-      "fund_flag": "unknown",
+      "fund_flow_main_yi": 3.02,
+      "fund_flag": "IN",
       "trade_plan": {
-        "mode": "split",
-        "shares": 200,
-        "first_shares": 100,
-        "add_shares": 100,
-        "add_price": 4.4,
-        "first_cost": 459,
-        "stop_loss": 4.5,
-        "stop_pct": 1.96,
-        "tp1": 4.96,
-        "tp1_pct": 8.0,
-        "tp2": 5.01,
-        "sell_ratio": 0.5
+        "mode": "watch",
+        "stop_loss": 27.63,
+        "tp1": 30.45,
+        "tp2": 30.43,
+        "note": "一手¥2819 > 预算¥1000, 仅观察不建仓"
       },
       "ai_source": "DeepSeek",
-      "ai_sentiment": "🔴 止损空间窄风险大"
+      "ai_sentiment": "🔴 止损空间窄，趋势偏弱"
     }
   ]
 }

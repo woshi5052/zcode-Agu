@@ -93,3 +93,5 @@
 2026-12-30 16:43:31|SNAPSHOT|cash=9900 pos=0 total=9900 pnl=-100 positions=0
 2026-12-31 16:29:13|BUY_SIGNAL|000630 | shares=200 | signal_price=4.59 | score=83
 2026-12-31 16:29:13|SNAPSHOT|cash=9900 pos=0 total=9900 pnl=-100 positions=0
+2027-01-01 16:44:48|BUY_FILL|000630 | shares=200 | fill_price=4.25 | signal_price=4.59 | slippage=-7.36% | fee=5.43 | stop_loss=4.17
+2027-01-01 16:44:48|SNAPSHOT|cash=9044 pos=918 total=9962 pnl=-38 positions=1

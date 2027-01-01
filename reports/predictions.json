@@ -997,5 +997,32 @@
       "tp1": 4.96,
       "tp2": 5.01
     }
+  },
+  {
+    "id": "000063_2027-01-01",
+    "date": "2027-01-01",
+    "code": "000063",
+    "name": "中兴通讯",
+    "entry_price": 28.19,
+    "stop_loss": 27.63,
+    "stop_pct": 1.99,
+    "confidence": "LOW",
+    "signals": [
+      "MACD金叉+RSI>50",
+      "🟢主力净流入3.02亿",
+      "观察参考:一手超10%仓位预算,模拟盘未跟踪"
+    ],
+    "status": "pending",
+    "pnl_pct": null,
+    "closed_date": null,
+    "trade_plan": {
+      "mode": "watch",
+      "shares": null,
+      "first_shares": null,
+      "add_shares": null,
+      "add_price": null,
+      "tp1": 30.45,
+      "tp2": 30.43
+    }
   }
 ]

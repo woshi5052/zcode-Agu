@@ -1,5 +1,5 @@
 {
-  "time_bjt": "2027-01-01 00:27:16",
+  "time_bjt": "2027-01-02 00:43:25",
   "feishu_ok": true,
   "feishu_skipped": false,
   "event": "schedule",
@@ -10,9 +10,9 @@
   "ai_used": true,
   "fund_flags": [
     {
-      "code": "000630",
-      "fund_flag": "unknown",
-      "flow_yi": null
+      "code": "000063",
+      "fund_flag": "IN",
+      "flow_yi": 3.02
     }
   ]
 }
